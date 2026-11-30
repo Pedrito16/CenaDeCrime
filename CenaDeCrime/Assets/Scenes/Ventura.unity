@@ -4550,7 +4550,7 @@ MonoBehaviour:
     - Boa noite detetive Michael.
     - "Te chamamos aqui pois precisamos da sua ajuda para desvendar esse mist\xE9rio."
     - "Colete evid\xEAncias e desvende o caso misterioso."
-    - "Voc\xEA pode checar a prancheta apertando um, e pode checar as evid\xEAncias
+    - "Voc\xEA pode checar a prancheta apertando um (1), e pode checar as evid\xEAncias
       apertando TAB."
     onLinesEnd:
       m_PersistentCalls:
@@ -7786,6 +7786,14 @@ PrefabInstance:
     - target: {fileID: 4646669634229460614, guid: 288e981d33f9e4349a40cdbc88ea2654, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 4671970459477917504, guid: 288e981d33f9e4349a40cdbc88ea2654, type: 3}
+      propertyPath: maxSpeed
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4671970459477917504, guid: 288e981d33f9e4349a40cdbc88ea2654, type: 3}
+      propertyPath: sprintMaxSpeed
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4671970459477917504, guid: 288e981d33f9e4349a40cdbc88ea2654, type: 3}
       propertyPath: spawnPoints.Array.size

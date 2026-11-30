@@ -13,5 +13,4 @@ MonoBehaviour:
   m_Name: RoupasHomem
   m_EditorClassIdentifier: Assembly-CSharp::EvidenceInfoSO
   evidenceName: "Roupas de algu\xE9m jogadas"
-  evidenceDescription: "Esse tamanho de roupa masculina n\xE3o confere com as outras
-    dessa casa..."
+  evidenceDescription: 'Tamanho: P'
