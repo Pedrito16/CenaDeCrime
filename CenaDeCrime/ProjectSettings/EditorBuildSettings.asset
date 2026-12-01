@@ -27,6 +27,9 @@ EditorBuildSettings:
     path: Assets/Scenes/CutsceneMulher.unity
     guid: 4f66536f01e86c746941a40179f2f402
   - enabled: 1
+    path: Assets/Scenes/Carta.unity
+    guid: 9f4fc23c874b1ee4b804d60815f7c849
+  - enabled: 1
     path: Assets/Scenes/CutsceneAssassino.unity
     guid: 73b625994e0b8994683abfa6c534732e
   - enabled: 1

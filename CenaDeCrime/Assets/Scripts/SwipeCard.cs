@@ -4,6 +4,7 @@ using DG.Tweening;
 public class SwipeCard : MonoBehaviour
 {
     [SerializeField] Transform cardTransform;
+    [SerializeField] AudioSource flipSound;
     [SerializeField] float rotationTime = 0.5f;
     [SerializeField] float swipeThreshold = 10f;
     [SerializeField] Vector2 initialScrollPos;
@@ -27,6 +28,7 @@ public class SwipeCard : MonoBehaviour
     }
     public void HandleSwipe(Vector2 swipeDelta)
     {
+        flipSound.Play();
         if (swipeDelta.x > 0)
             spinTween = cardTransform.DORotate(new Vector3(0, cardTransform.rotation.eulerAngles.y - 180, 0), rotationTime).OnComplete(() => spinTween = null);
         else if (swipeDelta.x < 0)
