@@ -7,6 +7,15 @@
             "id": "722cf1b3-d680-4d50-bc2b-0269576def0b",
             "actions": [
                 {
+                    "name": "Mouse",
+                    "type": "Value",
+                    "id": "43217888-e744-4435-9fd3-a632dd51431d",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
                     "name": "Move",
                     "type": "Value",
                     "id": "55039459-9355-4983-bc83-5443124d9618",
@@ -516,6 +525,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Escape",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8afe2418-becb-4624-a888-ac675215acc3",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouse",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

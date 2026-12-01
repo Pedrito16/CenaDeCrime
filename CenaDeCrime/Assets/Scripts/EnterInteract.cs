@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 public class EnterInteract : Interactable
 {
     [SerializeField] private string sceneName;
+    [SerializeField] float delayTime = 1f;
+    [SerializeField] AudioSource enterSound;
     [SerializeField] private Vector3 playerPosOnNewScene;
     protected override void Start()
     {
@@ -12,11 +14,12 @@ public class EnterInteract : Interactable
     public override void Interact()
     {
         gameManager.interactUI.SetTextAtive(false);
+        enterSound.Play();
         StartCoroutine(OneSecond());
     }
     IEnumerator OneSecond()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(delayTime);
         SceneManager.LoadScene(sceneName);
 
     }

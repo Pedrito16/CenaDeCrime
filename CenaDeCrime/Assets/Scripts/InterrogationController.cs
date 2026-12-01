@@ -109,6 +109,7 @@ public class InterrogationController : MonoBehaviour
     void OnDeselectSuspect()
     {
         Suspect currentSuspect = suspects[currentSuspectIndex];
+        currentSuspect.lightSource.SetActive(false);
         StopCoroutine(typeWritterCoroutine);
         text.gameObject.SetActive(false);
         suspectNameText.gameObject.SetActive(false);
