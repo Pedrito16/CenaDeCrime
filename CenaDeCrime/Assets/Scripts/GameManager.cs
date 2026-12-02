@@ -12,6 +12,7 @@ public class GameManager : MonoBehaviour
     public InteractRaycast interactRaycast;
     public InterrogationController interrogationController;
     public CheckBoxVerifier checkBoxVerifier;
+    public AudioSource collectEvidenceSound;
     public static GameManager instance;
 
 
@@ -30,6 +31,12 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         print("player movement na cena: " + UnityEngine.SceneManagement.SceneManager.GetActiveScene().name + " = " + playerMovement);
+        collectEvidenceSound = GetComponentInChildren<AudioSource>();
+    }
+    public void PlayEvidenceSound()
+    {
+        if (collectEvidenceSound != null)
+            collectEvidenceSound.Play();
     }
     public void AutoDestroy()
     {

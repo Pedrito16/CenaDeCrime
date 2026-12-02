@@ -22,6 +22,7 @@ public class InterrogationController : MonoBehaviour
     [SerializeField] TMP_Text text;
     [SerializeField] TMP_Text suspectNameText;
     [SerializeField] PassScene passSceneScript;
+    [SerializeField] AudioSource selectSound;
 
     [Header("Config")]
     [SerializeField] float typeWritterSpeed = 0.05f;
@@ -96,6 +97,7 @@ public class InterrogationController : MonoBehaviour
         isAnimationComplete = false;
         camScript.enabled = false;
 
+        selectSound?.Play();
         onSelectSuspect?.Invoke();
 
         mainCameraTransform.DOMove(currentSuspect.frontFaceCam.position, 0.5f).OnComplete(() =>

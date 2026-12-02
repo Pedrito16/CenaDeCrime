@@ -3,6 +3,7 @@ using UnityEngine;
 public class EvidenceCollector : Interactable
 {
     [SerializeField] InventoryItem itemScript;
+    
     protected override void Start()
     {
         base.Start();
@@ -19,6 +20,7 @@ public class EvidenceCollector : Interactable
         InventoryController inventoryController = GameManager.instance.inventoryController;
         if (inventoryController.isActivated) return;
 
+        GameManager.instance.PlayEvidenceSound();
         itemScript.enabled = true;
         gameObject.layer = LayerMask.NameToLayer("InventoryLayer");
         inventoryController.AddItem(itemScript);
